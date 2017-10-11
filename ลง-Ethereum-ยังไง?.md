@@ -15,3 +15,4 @@ Operating System: windows
 GOPATH=
 GOROOT=c:\go
 ```
+# ถ้ารันโปรแกรม `geth` อย่างเดียวจะเป็นการเข้าร่วมกับ ethereum จริง
